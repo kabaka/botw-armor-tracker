@@ -18,7 +18,7 @@
   "type": "commonjs",
   "devDependencies": {
     "husky": "^9.1.6",
-    "jsdom": "^28.1.0",
+    "jsdom": "^31.0.1",
     "vitest": "^4.1.0"
   }
 }
